@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="BOLT">
+  <rect width="120" height="120" fill="#050505" />
+  <g fill="#ffffff">
+    <path d="M22 22 H78 Q100 22 100 47 Q100 60 88 67 Q102 73 102 90 Q102 110 80 110 H22 Z M44 42 V62 H72 Q82 62 82 52 Q82 42 72 42 Z M44 72 V90 H75 Q88 90 88 81 Q88 72 75 72 Z" />
+    <rect x="55" y="40" width="5" height="24" fill="#050505" />
+    <rect x="55" y="70" width="5" height="22" fill="#050505" />
+  </g>
+  <rect x="100" y="0" width="20" height="20" fill="#e10600" />
+</svg>

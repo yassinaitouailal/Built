@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" fill="none" role="img" aria-label="BOLT FITNESS">
+  <g fill="#ffffff">
+    <!-- B -->
+    <path d="M30 30 H110 Q150 30 150 65 Q150 85 130 95 Q155 105 155 130 Q155 170 110 170 H30 Z M62 60 V90 H100 Q118 90 118 75 Q118 60 100 60 Z M62 110 V140 H105 Q123 140 123 125 Q123 110 105 110 Z" />
+    <!-- gap notch B -->
+    <rect x="78" y="58" width="6" height="34" fill="#000" />
+    <rect x="78" y="108" width="6" height="34" fill="#000" />
+
+    <!-- O -->
+    <path d="M250 30 Q200 30 200 100 Q200 170 250 170 Q300 170 300 100 Q300 30 250 30 Z M250 60 Q232 60 232 100 Q232 140 250 140 Q268 140 268 100 Q268 60 250 60 Z" />
+    <rect x="246" y="55" width="8" height="26" fill="#000" />
+    <rect x="246" y="120" width="8" height="26" fill="#000" />
+
+    <!-- L -->
+    <path d="M335 30 H368 V140 H440 V170 H335 Z" />
+    <rect x="378" y="138" width="22" height="6" fill="#000" />
+
+    <!-- T -->
+    <path d="M460 30 H580 V60 H536 V170 H504 V60 H460 Z" />
+    <rect x="496" y="58" width="48" height="6" fill="#000" />
+  </g>
+
+  <!-- FITNESS subtitle -->
+  <g fill="#ffffff" font-family="'Bebas Neue','Oswald','Impact',sans-serif" font-size="34" letter-spacing="14" font-weight="400">
+    <text x="300" y="205" text-anchor="middle">FITNESS</text>
+  </g>
+</svg>

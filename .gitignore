@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env*
+!.env.example
+.DS_Store
+*.log
+tsconfig.tsbuildinfo
+
+# WhatsApp source assets (already copied into public/)
+WhatsApp Image*
+WhatsApp Video*
